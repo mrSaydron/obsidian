@@ -35,7 +35,7 @@
 | Passive Voice - Past Perfect | [[Passive Voice - Past Perfect]] | 2026-12-22 | 2 | 6 | 2.5 | 4 | 2026-12-16 |
 | Passive Voice - Questions in Simple Tenses | [[Passive Voice - Questions in Simple Tenses]] | 2026-12-24 | 2 | 6 | 2.5 | 4 | 2026-12-18 |
 | Passive Voice - Questions in Continuous Tenses | [[Passive Voice - Questions in Continuous Tenses]] | 2026-12-25 | 2 | 6 | 2.6 | 4 | 2026-12-19 |
-| Passive Voice - Questions in Perfect Tenses | [[Passive Voice - Questions in Perfect Tenses]] | 2026-12-04 | 1 | 1 | 2.6 | 5 | 2026-12-03 |
+| Passive Voice - Questions in Perfect Tenses | [[Passive Voice - Questions in Perfect Tenses]] | 2026-12-25 | 2 | 6 | 2.6 | 4 | 2026-12-19 |
 
 ## Правила обновления SM-2
 
