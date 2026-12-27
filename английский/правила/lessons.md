@@ -24,7 +24,7 @@
 | Adjectives that end in "-ed", "-ing" | [[Adjectives that end in -ed, -ing]] | 2027-01-23 | 4 | 49 | 2.9 | 5 | 2026-12-05 |
 | Indefinite pronouns | [[Indefinite pronouns]] | 2027-01-13 | 4 | 31 | 2.22 | 3 | 2026-12-13 |
 | defining relative clauses | [[defining relative clauses]] | 2027-01-21 | 4 | 37 | 2.46 | 4 | 2026-12-15 |
-| non-defining relative clauses | [[non-defining relative clauses]] | 2026-12-21 | 3 | 16 | 2.6 | 4 | 2026-12-05 |
+| non-defining relative clauses | [[non-defining relative clauses]] | 2027-02-07 | 4 | 43 | 2.7 | 5 | 2026-12-26 |
 | Defining and Non-defining Relative Clauses | [[Defining and Non-defining Relative Clauses]] | 2026-12-23 | 3 | 16 | 2.7 | 5 | 2026-12-07 |
 | Passive Voice - Present Simple | [[Passive Voice - Present Simple]] | 2027-01-04 | 3 | 15 | 2.5 | 4 | 2026-12-20 |
 | Passive Voice - Past Simple | [[Passive Voice - Past Simple]] | 2027-01-09 | 3 | 16 | 2.6 | 4 | 2026-12-24 |
