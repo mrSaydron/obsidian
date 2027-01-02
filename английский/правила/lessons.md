@@ -5,7 +5,7 @@
 | Тема | Файл | next_review | repetitions | interval_days | ease_factor | last_grade | updated |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Subject and Object Questions | [[Subject and Object Questions]] | 2027-01-29 | 5 | 142 | 2.9 | 4 | 2026-09-09 |
-| Tag Question | [[Tag Question]] | 2026-12-26 | 4 | 35 | 2.48 | 5 | 2026-11-21 |
+| Tag Question | [[Tag Question]] | 2027-03-29 | 5 | 87 | 2.48 | 4 | 2027-01-01 |
 | Alternative Question | [[Alternative Question]] | 2027-01-17 | 6 | 53 | 1.78 | 4 | 2026-11-25 |
 | Past Simple | [[Past Simple]] | 2027-01-17 | 5 | 120 | 2.8 | 5 | 2026-09-19 |
 | Prepositions of Time | [[Prepositions of Time]] | 2026-12-27 | 5 | 101 | 2.66 | 5 | 2026-09-17 |
@@ -36,7 +36,8 @@
 | Passive Voice - Questions in Simple Tenses | [[Passive Voice - Questions in Simple Tenses]] | 2027-01-13 | 3 | 16 | 2.6 | 5 | 2026-12-28 |
 | Passive Voice - Questions in Continuous Tenses | [[Passive Voice - Questions in Continuous Tenses]] | 2027-01-13 | 3 | 16 | 2.6 | 4 | 2026-12-28 |
 | Passive Voice - Questions in Perfect Tenses | [[Passive Voice - Questions in Perfect Tenses]] | 2027-01-14 | 3 | 16 | 2.6 | 4 | 2026-12-29 |
-| Passive Voice - Modals and Adverb Placement | [[Passive Voice - Modals and Adverb Placement]] | 2026-12-25 | 0 | 1 | 2.5 | — | 2026-12-24 |
+| Passive Voice - Modals and Adverb Placement | [[Passive Voice - Modals and Adverb Placement]] | 2027-01-02 | 1 | 1 | 2.6 | 5 | 2027-01-01 |
+| Must, Have to, Mustn’t and Don’t Have To | [[Must, Have to, Mustn’t and Don’t Have To]] | 2027-01-02 | 0 | 1 | 2.5 | — | 2027-01-01 |
 
 ## Правила обновления SM-2
 
